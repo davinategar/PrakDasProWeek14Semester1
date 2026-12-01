@@ -13,5 +13,7 @@ public class cafe07 {
 
     public static void main(String[] args) {
         Menu();
+        Menu();
+        Menu();
     }
 }
